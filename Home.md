@@ -26,12 +26,15 @@ View [source code](https://github.com/erchinoK/Gesture-Detection-for-VR/tree/mas
 ***
 
 _Hand gesture to open the menu:_
+
 ![Real palm](/erchinoK/Gesture-Detection-for-VR/blob/master/Assets/Images/palm-real.jpg?raw=true)
 
 _Hand gesture to close the menu:_
+
 ![Real Ok](/erchinoK/Gesture-Detection-for-VR/blob/master/Assets/Images/ok-real.jpg?raw=true)
 
 _Hand gesture to grab objects and walk:_
+
 ![Real grab](/erchinoK/Gesture-Detection-for-VR/blob/master/Assets/Images/grab-real.jpg?raw=true)
 
 _Example of grabbing an object in VR:_

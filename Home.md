@@ -22,3 +22,18 @@ Virtual Reality headset for smartphones, a smartphone with a back camera.
 View [video](https://www.youtube.com/watch?v=XnVIvu7zGhQ&feature=youtu.be).
 
 View [source code](https://github.com/erchinoK/Gesture-Detection-for-VR/tree/master/Assets).
+
+_Hand gesture to open the menu:_
+![Real palm](/erchinoK/Gesture-Detection-for-VR/blob/master/Assets/Images/palm-real.jpg?raw=true)
+
+_Hand gesture to close the menu:_
+![Real Ok](/erchinoK/Gesture-Detection-for-VR/blob/master/Assets/Images/ok-real.jpg?raw=true)
+
+_Hand gesture to grab objects and walk:_
+![Real grab](/erchinoK/Gesture-Detection-for-VR/blob/master/Assets/Images/grab-real.jpg?raw=true)
+
+_Example of grabbing an object:_
+![Grabbing VR](/erchinoK/Gesture-Detection-for-VR/blob/master/Assets/Images/grab-vr.jpg?raw=true)
+
+_Example of walking (by hovering the green ball at the right of the screen):_
+![Walking VR](/erchinoK/Gesture-Detection-for-VR/blob/master/Assets/Images/walk-vr.jpg?raw=true)

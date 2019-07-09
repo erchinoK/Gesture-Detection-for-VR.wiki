@@ -32,8 +32,8 @@ _Hand gesture to close the menu:_
 _Hand gesture to grab objects and walk:_
 ![Real grab](/erchinoK/Gesture-Detection-for-VR/blob/master/Assets/Images/grab-real.jpg?raw=true)
 
-_Example of grabbing an object:_
+_Example of grabbing an object in VR:_
 ![Grabbing VR](/erchinoK/Gesture-Detection-for-VR/blob/master/Assets/Images/grab-vr.jpg?raw=true)
 
-_Example of walking (by hovering the green ball at the right of the screen):_
+_Example of walking in VR (by hovering the green ball at the right of the screen):_
 ![Walking VR](/erchinoK/Gesture-Detection-for-VR/blob/master/Assets/Images/walk-vr.jpg?raw=true)

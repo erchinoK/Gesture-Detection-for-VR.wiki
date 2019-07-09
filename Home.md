@@ -23,6 +23,8 @@ View [video](https://www.youtube.com/watch?v=XnVIvu7zGhQ&feature=youtu.be).
 
 View [source code](https://github.com/erchinoK/Gesture-Detection-for-VR/tree/master/Assets).
 
+***
+
 _Hand gesture to open the menu:_
 ![Real palm](/erchinoK/Gesture-Detection-for-VR/blob/master/Assets/Images/palm-real.jpg?raw=true)
 

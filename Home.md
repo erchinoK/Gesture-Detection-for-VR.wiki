@@ -10,6 +10,8 @@ C#.
 Unity3D (Game Engine).
 
 ### Description:
+Dissertation 2018 - MsC. in Computing Science - Griffith College Dublin.
+
 Virtual Reality is an experience in which the user feels immersed in a virtual three-dimensional environment and is able to look around and interact with the computer-generated world. The most popular method to achieve the immersion is by using Virtual Reality headsets that display the virtual world just in front of the user’s eyes and have sensors that track the head’s movements to change the viewpoint of the scene. Since modern smartphones are increasing their computational power and are also packaged with sensors, many of them support Virtual Reality and can be placed inside a low-cost case to emulate other advanced headsets. However, the manipulation of the virtual world is limited in these specific systems mainly because smartphones rely on the touchscreen to interact.
 
 This project proposes an intuitive method of interaction in mobile Virtual Reality applications by using the phone’s camera to detect the user’s hand gestures and apply actions accordingly. The algorithm studied is the one developed by Viola and Jones with the support of a computer vision library: OpenCV. Viola and Jones algorithm was originally implemented to detect faces in real-time but with the right training process, it can recognise any variety of object classes, in this case, the hand gestures. The training process requires gathering a massive collection of samples that include the object of interest and background images. Finally, a machine learning variant is applied to the data to properly train the detector.

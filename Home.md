@@ -22,7 +22,7 @@ This framework is intended to provide a viable and accessible method of interact
 Virtual Reality headset for smartphones, a smartphone with a back camera.
 
 ### Video:
-View [video](https://www.youtube.com/watch?v=XnVIvu7zGhQ&feature=youtu.be).
+View [demo](https://www.youtube.com/watch?v=XnVIvu7zGhQ&feature=youtu.be).
 
 ### Source Code:
 View [source code](https://github.com/erchinoK/Gesture-Detection-for-VR/tree/master/Assets).

@@ -48,3 +48,6 @@ _Example of grabbing an object in VR:_
 
 _Example of walking in VR (by hovering the green ball at the right of the screen):_
 ![Walking VR](/erchinoK/Gesture-Detection-for-VR/blob/master/Assets/Images/walk-vr.jpg?raw=true)
+
+_Example of accepting in VR:_
+![Ok VR](/erchinoK/Gesture-Detection-for-VR/blob/master/Assets/Images/ok-vr.jpg?raw=true)

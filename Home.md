@@ -10,7 +10,7 @@ C#.
 Unity3D (Game Engine).
 
 ### Description:
-Dissertation 2018 - MsC. in Computing Science - Griffith College Dublin.
+Dissertation 2018 - MsC. in Computing - Griffith College Dublin.
 
 Virtual Reality is an experience in which the user feels immersed in a virtual three-dimensional environment and is able to look around and interact with the computer-generated world. The most popular method to achieve the immersion is by using Virtual Reality headsets that display the virtual world just in front of the user’s eyes and have sensors that track the head’s movements to change the viewpoint of the scene. Since modern smartphones are increasing their computational power and are also packaged with sensors, many of them support Virtual Reality and can be placed inside a low-cost case to emulate other advanced headsets. However, the manipulation of the virtual world is limited in these specific systems mainly because smartphones rely on the touchscreen to interact.
 

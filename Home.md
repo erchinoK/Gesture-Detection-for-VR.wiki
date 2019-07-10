@@ -1,4 +1,4 @@
-# Welcome to the Gesture-Detection-for-VR wiki!
+## Welcome to the Gesture-Detection-for-VR wiki!
 
 ### Title:
 Real-time hand detection for interactive Virtual Reality applications in smartphones

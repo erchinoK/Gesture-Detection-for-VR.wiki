@@ -33,8 +33,8 @@ View [source code](https://github.com/erchinoK/Gesture-Detection-for-VR/tree/mas
 
 _VR Headset for smartphone:_
 
-![Headset](/erchinoK/Gesture-Detection-for-VR/blob/master/Assets/Images/headset-1.jpg?raw=true)
 ![Headset](/erchinoK/Gesture-Detection-for-VR/blob/master/Assets/Images/headset-2.jpg?raw=true)
+![Headset](/erchinoK/Gesture-Detection-for-VR/blob/master/Assets/Images/headset-1.jpg?raw=true)
 
 _VR gesture detection:_
 

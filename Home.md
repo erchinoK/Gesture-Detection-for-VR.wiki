@@ -32,10 +32,14 @@ View [source code](https://github.com/erchinoK/Gesture-Detection-for-VR/tree/mas
 ### Usage:
 
 _VR Headset for smartphone:_
-![Headset](/erchinoK/Gesture-Detection-for-VR/blob/master/Assets/Images/headset.jpg?raw=true)
+
+![Headset](/erchinoK/Gesture-Detection-for-VR/blob/master/Assets/Images/headset-1.jpg?raw=true)
+![Headset](/erchinoK/Gesture-Detection-for-VR/blob/master/Assets/Images/headset-2.jpg?raw=true)
 
 _VR gesture detection:_
-![Gesture detection](/erchinoK/Gesture-Detection-for-VR/blob/master/Assets/Images/palm-real.jpg?raw=true)
+
+![Gesture detection](/erchinoK/Gesture-Detection-for-VR/blob/master/Assets/Images/headset-3.jpg?raw=true)
+![Gesture detection](/erchinoK/Gesture-Detection-for-VR/blob/master/Assets/Images/headset-4.jpg?raw=true)
 
 ### Examples of hand gestures to detect:
 

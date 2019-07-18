@@ -1,7 +1,7 @@
 ## Welcome to the Gesture-Detection-for-VR wiki!
 
 ### Title:
-Real-time hand detection for interactive Virtual Reality applications in smartphones
+Dissertation: Real-time hand detection for interactive Virtual Reality applications in smartphones
 
 ### Programming language: 
 C#.
